@@ -694,5 +694,11 @@
     "score": -3,
     "label": "경계",
     "confidence": 2
+  },
+  {
+    "as_of": "2026-12-09",
+    "score": -23,
+    "label": "경계",
+    "confidence": 2
   }
 ]
