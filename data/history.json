@@ -760,5 +760,11 @@
     "score": -20,
     "label": "경계",
     "confidence": 2
+  },
+  {
+    "as_of": "2026-12-23",
+    "score": -38,
+    "label": "위험회피",
+    "confidence": 2
   }
 ]
