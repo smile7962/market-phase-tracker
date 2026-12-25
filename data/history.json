@@ -772,5 +772,11 @@
     "score": -31,
     "label": "위험회피",
     "confidence": 3
+  },
+  {
+    "as_of": "2026-12-25",
+    "score": -31,
+    "label": "위험회피",
+    "confidence": 3
   }
 ]
