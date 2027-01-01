@@ -802,5 +802,11 @@
     "score": -46,
     "label": "위험회피",
     "confidence": 5
+  },
+  {
+    "as_of": "2027-01-01",
+    "score": -38,
+    "label": "위험회피",
+    "confidence": 4
   }
 ]
